@@ -7,6 +7,6 @@ The application consists of frontend and backend servers. They communicate throu
 The backend is made on Node js and Express js. The DB is MongoDB, which is a NoSQL.
 The frontend is made on Angular 19.
 
-Backend documentation [here](https://github.com/Valentin2701/GeoBulgaria/wiki/Backend-Documentation)
+Backend documentation [here](https://github.com/Valentin2701/GeoBulgaria/wiki/Backend-Documentation).
 
-Frontend documentation here
+Frontend documentation [here](https://github.com/Valentin2701/GeoBulgaria/wiki/Frontend-Documentation).
