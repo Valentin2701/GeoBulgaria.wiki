@@ -1,4 +1,4 @@
-# Welcome to the GeoBulgaria wiki!
+# Welcome to the GeoBulgaria's documentation
 
 This is an application that let's you interact with a map of Bulgaria and find information about the regions in the country, its nature, national parks, rivers and minerals.
 
