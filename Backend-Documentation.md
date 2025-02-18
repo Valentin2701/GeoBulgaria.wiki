@@ -7,7 +7,7 @@ It is connected to a NoSQL MongoDB through mongoose ORM.
 
 It is constructed of a couple of modules, including:
 * models - the schemas for the DB (See them [here](https://github.com/Valentin2701/GeoBulgaria/wiki/DB-Schemas))
-* services - The business logic of the application. Uses the schemas in the model to get data from DB (See them here)
+* services - The business logic of the application. Uses the schemas in the model to get data from DB (See them [here](https://github.com/Valentin2701/GeoBulgaria/wiki/BE-services-documentation))
 * controllers - Resolve the requests using the services and gives the response (You can see the API documentation here)
 * middlewares - Used mainly for authentication and authorization
 
